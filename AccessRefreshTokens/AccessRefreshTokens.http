@@ -1,0 +1,6 @@
+@AccessRefreshTokens_HostAddress = http://localhost:5247
+
+GET {{AccessRefreshTokens_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
